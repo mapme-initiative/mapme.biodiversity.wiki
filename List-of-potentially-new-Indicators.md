@@ -10,6 +10,7 @@ The following list is a collection of indicators that could be potentially added
 5. Nightlights
 6. Conflict Data
 7. Atmospheric Emissions
+8. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
