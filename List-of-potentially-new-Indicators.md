@@ -9,8 +9,9 @@ The following list is a collection of indicators that could be potentially added
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
-7. Atmospheric Emissions
-8. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
+7. Fire Burn Severity to assess vegetation damage from fire see [here](https://zenodo.org/record/4265209) 
+8. Atmospheric Emissions
+9. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
