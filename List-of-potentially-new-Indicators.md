@@ -19,3 +19,8 @@ The following list is a collection of indicators that could be potentially added
 - [ ] Possible data-sources
 - [ ] spatial and temporal resolutions available
 - [ ] other available R packages or routines that could help for code development
+
+# Comments for discussion:
+
+- Deforestation and forest degradation 1990-now ([JRC-TMF](https://forobs.jrc.ec.europa.eu/TMF/data.php))
+- Nelson data from 2000 (to avoid endogeneity: matching variables must not be post-treatment and should not be possibly influenced by treatment, which is the case for road construction/improvement/maintenance).
