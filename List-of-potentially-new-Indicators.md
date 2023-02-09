@@ -5,13 +5,14 @@ The following list is a collection of indicators that could be potentially added
 
 1. Agricultural Aptitutde
 2. NDVI
-3. Land Use in Forest Loss Areas
+3. Land Use in Forest Loss Areas see [here](https://www.science.org/doi/abs/10.1126/science.aau3445#supplementary-materials)
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
 7. Fire Burn Severity to assess vegetation damage from fire see [here](https://zenodo.org/record/4265209) 
 8. Atmospheric Emissions
 9. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
+10. Nelson et al. Accessibility map from the year 2000 to avoid endogeneity in statistical estimations of land conversion between 2001 and 2020 (currently used is 2015)
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
