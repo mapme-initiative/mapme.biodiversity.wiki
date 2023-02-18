@@ -31,3 +31,10 @@ The following list is a collection of indicators that could be potentially added
 # Data inventories to review
 
 -  Stephenson, P. J., & Stengel, C. (2020). An inventory of biodiversity data sources for conservation monitoring. PLoS One, 15(12), e0242923, [Available online](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242923)
+
+Data source lists curated by Qiusheng Wu:
+- A list of open geospatial datasets on AWS: [aws-open-data-geo](https://github.com/giswqs/aws-open-data-geo)
+- A list of geospatial datasets on Microsoft Planetary Computer: [Planetary-Computer-Catalog](https://github.com/giswqs/Planetary-Computer-Catalog)
+- A list of geospatial datasets on Google Earth Engine: [Earth-Engine-Catalog](https://github.com/giswqs/Earth-Engine-Catalog)
+- A list of geospatial datasets on NASA's Common Metadata Repository (CMR): [NASA-CMR-STAC](https://github.com/giswqs/NASA-CMR-STAC)
+- A list of geospatial data catalogs: [geospatial-data-catalogs](https://github.com/giswqs/geospatial-data-catalogs)
