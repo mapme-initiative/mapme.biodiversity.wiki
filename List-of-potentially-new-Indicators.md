@@ -31,6 +31,7 @@ The following list is a collection of indicators that could be potentially added
 # Data inventories to review
 
 -  Stephenson, P. J., & Stengel, C. (2020). An inventory of biodiversity data sources for conservation monitoring. PLoS One, 15(12), e0242923, [Available online](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242923)
+- [Products from Copernicus Global Land Service](https://land.copernicus.eu/global/products/)
 
 Data source lists curated by Qiusheng Wu:
 - A list of open geospatial datasets on AWS: [aws-open-data-geo](https://github.com/giswqs/aws-open-data-geo)
