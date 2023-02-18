@@ -27,3 +27,7 @@ The following list is a collection of indicators that could be potentially added
 
 - Deforestation and forest degradation 1990-now ([JRC-TMF](https://forobs.jrc.ec.europa.eu/TMF/data.php))
 - Nelson data from 2000 (to avoid endogeneity: matching variables must not be post-treatment and should not be possibly influenced by treatment, which is the case for road construction/improvement/maintenance).
+
+# Data inventories to review
+
+-  Stephenson, P. J., & Stengel, C. (2020). An inventory of biodiversity data sources for conservation monitoring. PLoS One, 15(12), e0242923, [Available online](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242923)
