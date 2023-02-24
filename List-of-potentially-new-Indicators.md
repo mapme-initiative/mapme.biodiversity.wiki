@@ -15,6 +15,7 @@ The following list is a collection of indicators that could be potentially added
 10. Nelson et al. Accessibility map from the year 2000 to avoid endogeneity in statistical estimations of land conversion between 2001 and 2020 (currently used is 2015)
 11. Keeping an eye on the development of a new global 30m [DTM](https://opengeohub.medium.com/an-ensemble-digital-terrain-model-of-the-world-at-30-m-spatial-resolution-edtm30-b4fcff38164c) 
 12) New Biomass estimations see [here](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass)
+13) Intersected Area with Indigenous territories
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
