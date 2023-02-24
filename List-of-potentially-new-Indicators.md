@@ -5,7 +5,7 @@ The following list is a collection of indicators that could be potentially added
 
 1. Agricultural Aptitutde
 2. NDVI
-3. Land Use in Forest Loss Areas see [here](https://www.science.org/doi/abs/10.1126/science.aau3445#supplementary-materials)
+3. Land Use in Forest Loss Areas see [here](https://www.science.org/doi/abs/10.1126/science.aau3445#supplementary-materials) for a possible data source see the [Dynamic World Dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1)
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
@@ -13,8 +13,8 @@ The following list is a collection of indicators that could be potentially added
 8. Atmospheric Emissions
 9. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
 10. Nelson et al. Accessibility map from the year 2000 to avoid endogeneity in statistical estimations of land conversion between 2001 and 2020 (currently used is 2015)
-
 11. Keeping an eye on the development of a new global 30m [DTM](https://opengeohub.medium.com/an-ensemble-digital-terrain-model-of-the-world-at-30-m-spatial-resolution-edtm30-b4fcff38164c) 
+12) New Biomass estimations see [here](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass)
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
