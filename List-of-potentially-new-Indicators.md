@@ -16,7 +16,7 @@ The following list is a collection of indicators that could be potentially added
 11. Keeping an eye on the development of a new global 30m [DTM](https://opengeohub.medium.com/an-ensemble-digital-terrain-model-of-the-world-at-30-m-spatial-resolution-edtm30-b4fcff38164c) 
 12. New Biomass and forest change estimations from ESA see [here](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass)
 13. Intersected Area with Indigenous territories
-14: Anthromes: Anthromes are discusses as a superior classification system then biomes because most of the earth surface is altered by human beings see [this paper](https://www.pnas.org/doi/full/10.1073/pnas.2023483118). Data is available [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/E3H3AK). There is also a paper [here](https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.12220)which discusses why anthromes could be better for conservation prioritization. 
+14. Anthromes: Anthromes are discusses as a superior classification system then biomes because most of the earth surface is altered by human beings see [this paper](https://www.pnas.org/doi/full/10.1073/pnas.2023483118). Data is available [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/E3H3AK). There is also a paper [here](https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.12220)which discusses why anthromes could be better for conservation prioritization. 
 
 # Criteria that have to be fullfilled before developing a new indicator. 
 - [ ] Definition of reasearch question 
