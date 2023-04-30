@@ -5,7 +5,7 @@ The following list is a collection of indicators that could be potentially added
 
 1. Agricultural Aptitutde
 2. NDVI
-3. Land Use in Forest Loss Areas see [here](https://www.science.org/doi/abs/10.1126/science.aau3445#supplementary-materials) for a possible data source see the [Dynamic World Dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1)
+3. Land Use in Forest Loss Areas see [here](https://www.science.org/doi/abs/10.1126/science.aau3445#supplementary-materials) for a possible data source, [here](https://www.wri.org/research/estimating-role-seven-commodities-agriculture-linked-deforestation-oil-palm-soy-cattle) for a commodity-driven analysis approach and the [Dynamic World Dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1)
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
