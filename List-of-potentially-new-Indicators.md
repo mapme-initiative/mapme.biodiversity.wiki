@@ -9,7 +9,10 @@ The following list is a collection of indicators that could be potentially added
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
+   The political science literature differentiates different types of conflict. For example, terrorism has a very different definition than civil war. In practice, one has to be careful to be aware of these conceptual differences to avaoid pitfalls in the analysis. Here are three classical conflict data sources:
    * [Conflict in terms of war and civil war](https://ucdp.uu.se/) 
+   * [Terrorism](https://www.start.umd.edu/gtd/) 
+   * [Violent Events and protests](https://acleddata.com/) 
 7. Fire Burn Severity to assess vegetation damage from fire see [here](https://zenodo.org/record/4265209) 
 8. Atmospheric Emissions
 9. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
