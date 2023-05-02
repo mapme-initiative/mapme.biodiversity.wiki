@@ -9,6 +9,7 @@ The following list is a collection of indicators that could be potentially added
 4. Inland Surface Water
 5. Nightlights
 6. Conflict Data
+   * [Conflict in terms of war and civil war](https://ucdp.uu.se/) 
 7. Fire Burn Severity to assess vegetation damage from fire see [here](https://zenodo.org/record/4265209) 
 8. Atmospheric Emissions
 9. New Ecosystems Layer to complement or subsitute WWF (See Publication [here](https://www.sciencedirect.com/science/article/pii/S2351989419307231))
